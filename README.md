@@ -3,12 +3,12 @@
   src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=700&size=24&color=0078D7&vCenter=true&pause=1500&width=420&height=60&lines=Hi+~+I'm+Hargen;Backend+%C2%B7+AI"
   alt="Hi ~ I'm Hargen"
 />
-<img
+<!-- <img
   align="right"
   width="300"
   src="./assets/me.jpg"
   alt="Hargen"
-/>
+/> -->
 
 I build things for fun — and some of them actually ship.
 
