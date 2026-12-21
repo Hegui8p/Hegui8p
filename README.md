@@ -10,19 +10,20 @@
   alt="Hargen"
 /> -->
 
-I build things for fun — and some of them actually ship.
+<!-- I build things for fun — and some of them actually ship.
 
-- Interested in **backend development and AI applications**
+- Interested in **backend development and AI applications** -->
+
 - Pinned my undergrad notes here 👉 [UJS-IoT-Guide](https://github.com/Hegui8p/UJS-IoT-Guide)
 
 <br clear="both" />
 
-## Tech Stack
+<!-- ## Tech Stack
 
 <img
   src="https://skillicons.dev/icons?i=py,cpp,c,go,js,ts,vue,pytorch,docker,mysql,linux,git"
   alt="tech stack"
-/>
+/> -->
 
 ## Find Me
 
