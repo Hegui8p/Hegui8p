@@ -27,6 +27,5 @@ I build things for fun — and some of them actually ship.
 
 ## Find Me
 
-<!-- 替换成你自己的链接；不需要的整行删掉即可 -->
+<!-- 替换成你自己的链接；不需要的整行删掉即可。要加邮箱就另起一行：- Email: 你的邮箱 -->
 - GitHub: [Hegui8p](https://github.com/Hegui8p)
-- Email: 你的邮箱（建议用图片或留空，避免被爬虫）
